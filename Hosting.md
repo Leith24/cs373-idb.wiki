@@ -1,6 +1,6 @@
 # Setting Up The Rackspace Server  
 
-  The website is hosted through Carina using Docker Clusters. Information to set up the clusters was provided through tutorials located [[here]|https://getcarina.com/docs/tutorials/create-connect-cluster/#quickstart-terminal].
+  The website is hosted through Carina using Docker Clusters. Information to set up the clusters was provided through tutorials located [[here](https://getcarina.com/docs/tutorials/create-connect-cluster/#quickstart-terminal)].
 
 # Creating the Cluster
 
