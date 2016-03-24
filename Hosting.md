@@ -39,8 +39,8 @@
 
 We got www.meteorite-landings.me through [Namecheap] (https://www.namecheap.com/).
 - After registering a domain name, navigate to the dashboard to select the domain and got to `Manage`. 
-- Navigate to Advanced DNS and add an A record with the host `www.` and then set the IP to be the IP that is given when 
+- Navigate to Advanced DNS  
+- Add an A record with the host `www.` and then set the IP to be the output of     
    `docker port [app name lb] 80`  
-  is ran.
 
- - Finally, test the the domain name given to use the app.
+- Finally, test the the domain name given to use the app.
