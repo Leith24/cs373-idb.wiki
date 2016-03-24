@@ -9,10 +9,9 @@
  -  Click inside the dotted box labelled "Add Cluster..." to create a new cluster and give it a name of your choosing.
     -  Note: The [tutorial] (https://getcarina.com/docs/tutorials/create-connect-cluster/#quickstart-terminal) mentions enabling autoscaling.
  -  Wait for the cluster to build and then click the "Get access" button. You will be able to download a .zip of your cluster  
- - Depending on the OS you are running, you will have various commands. For our set-up, we ran:
+ - Depending on the OS you are running, you will have various commands. For our set-up, we ran:  
+
     `$ cd Downloads/mycluster `  
-
     `$ source docker.env  `    
-
     `$ export DOCKER_CERT_PATH=$(echo $DOCKER_CERT_PATH | sed 's#\/##1' | sed 's#\/#:\/#1')`  
  -  
