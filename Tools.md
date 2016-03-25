@@ -9,7 +9,7 @@
  Rackspace used to host the Carina cluster (set up instructions can be found in Hosting)
  Carina uses a cluster to host IDB app
 ### Apiary
- Used to document the API used for the IDB app
+ Used to document the API used for the IDB app. See the design section of this wiki for further details.
 ### Python, Flask, SQLAlchemy
  Used for the backend and database of the app
 
