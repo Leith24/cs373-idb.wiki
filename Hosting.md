@@ -44,3 +44,13 @@ We got www.meteorite-landings.me through [Namecheap] (https://www.namecheap.com/
    `docker port [app name lb] 80`  
 
 - Finally, test the the domain name given to use the app.
+
+# Errors Given
+
+When setting up the Carina deployment, we encounter many errors. Many of these errors were a result of active containers already using port 80. As advised by the Carina documentation and troubleshooting guides, the advised command to run is :  
+`docker ps -a | grep <port>/tcp`
+Once you have identified the container that is using the port, run:  
+`docker rm --force --volumes <containerId>  
+By using `--force` we can ensure that any container is removed, regardless of if it's running or not. For more information, try [here] (https://getcarina.com/docs/troubleshooting/troubleshooting-port-unavailable/).
+
+Another unique error encountered was when removal of containers corrupted the cluster. This required the cluster to be rebuilt. For an in depth guide to this, try [this] (https://getcarina.com/docs/troubleshooting/common-problems/)
