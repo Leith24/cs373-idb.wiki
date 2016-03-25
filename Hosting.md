@@ -51,6 +51,6 @@ When setting up the Carina deployment, we encounter many errors. Many of these e
 `docker ps -a | grep <port>/tcp`
 Once you have identified the container that is using the port, run:  
 `docker rm --force --volumes <containerId>  
-By using `--force` we can ensure that any container is removed, regardless of if it's running or not. For more information, try [here] (https://getcarina.com/docs/troubleshooting/troubleshooting-port-unavailable/).
+By using     `--force` we can ensure that any container is removed, regardless of if it's running or not. For more information, try [here] (https://getcarina.com/docs/troubleshooting/troubleshooting-port-unavailable/).
 
 Another unique error encountered was when removal of containers corrupted the cluster. This required the cluster to be rebuilt. For an in depth guide to this, try [this] (https://getcarina.com/docs/troubleshooting/common-problems/)
