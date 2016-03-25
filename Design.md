@@ -4,4 +4,6 @@ The API is designed to be simple to use and easy to understand for any client th
 
 #Models
 
-The models represent the three objects of interest for the website. Meteorites, their classifications, and where they have fallen. Each contains 
+The models represent the three objects of interest for the website. Meteorites, their classifications, and where they have fallen. Each contains information relevant to the individual objects, like touch down location and country square footage, things that would be relevant to analysis or quick information gathering on meteorites. Basic interconnection is that a meteorite has both a location and classification. Both have lists that contain meteorites that fall under them, for later display. 
+
+Countries and Classifications are handled differently in terms of how they are created/initialized. All the classifications should be initialized/set up before meteorites are added. This is because there is a limited number of them and acquiring all the necessary information is difficult to standardize just using something like the Wikipedia API. Countries, on the other hand, are created as meteorites are added to the database. This avoids adding countries that don't need to be added, and the information for the countries is easily acquirable.
