@@ -1,4 +1,4 @@
-![UML](https://github.com/Leith24/cs373-idb/app/static/images/UML.png.tiff)
+
 
 # RESTful API  
 
@@ -39,6 +39,8 @@ Finally, we are able to list all countries where any meteorite has fallen. The e
 * Number Found - This refers to the number of meteorites within the same country
 * Meteorites - This is the list of all meteorites that correspond to the country
 
+
+![UML](https://github.com/Leith24/cs373-idb/app/static/images/UML.png.tiff)
 #Models
 
 The models represent the three objects of interest for the website. Meteorites, their classifications, and the country in which they have fallen. Each contains information relevant to the individual objects, like touch down location and country square footage, things that would be relevant to analysis or quick information gathering on meteorites. Basic interconnection is that a meteorite has both a location and classification. Both have lists that contain meteorites that fall under them, for later display. 
