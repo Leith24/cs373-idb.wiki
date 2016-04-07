@@ -1,4 +1,4 @@
-![UML](https://github.com/Leith24/cs373-idb/UML.pdf)
+![UML](https://github.com/Leith24/cs373-idb/app/static/images/UML.png.tiff)
 
 # RESTful API  
 
