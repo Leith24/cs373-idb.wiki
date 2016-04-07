@@ -2,7 +2,7 @@
 ### Bootstrap
  Bootstrap used for GUI of the website. By using the grid style system, pages can be easily organized by column length and row height. This allows for an easy transition to mobile screens with a future possibility of adding variable sized screens over certain fixed sizes.
 ### AngularJS
- Used with JavaScript to implement the front end. We mainly use the open source 'ui-router' addon for routing in Angular. We chose ui-router because it allows for state-based views and therefore allow for nested views. We make API calls with Angular that serves the data needed for various pages. For example, with the meteorites pillar, we use the service $http and ui-routers 'resolve' method to make a GET request from our server. The server returns an array of meteorite objects, which we loop through and display with the directive 'ng-repeat'. Furthermore, we implement the sortable tables via Angular, by using onClick events to order the tables based on their attributes values, e.g. while 'name' for meteorites is ordered alphabetically, 'mass' is ordered from lowest to highest number.
+ Used with JavaScript to implement the front end, allowing the website to function as a single page application where all pillars are partials and are injected into a single page (index.html). We mainly use the open source 'ui-router' addon for routing in Angular. We chose ui-router because it allows for state-based views and therefore allow for nested views. We make API calls with Angular that serves the data needed for various pages. For example, with the meteorites pillar, we use the service $http and ui-routers 'resolve' method to make a GET request from our server. The server returns an array of meteorite objects, which we loop through and display with the directive 'ng-repeat'. Furthermore, we implement the sortable tables via Angular, by using onClick events to order the tables based on their attributes values, e.g. while 'name' for meteorites is ordered alphabetically, 'mass' is ordered from lowest to highest number.
 
 # Back-End  
 ### Rackspace, Carina
@@ -11,7 +11,7 @@
 ### Apiary
  Used to document the API used for the IDB app. See the design section of this wiki for further details.
 ### Python, Flask, flask-restless
-Flask is implemented via Python and is a lightweight framework that brings the various tools we've  used together. We also use Flask-restless, a add-on for Flask, to create a RESTful API that can be called and return various information (See the design section of this wiki for further details). 
+Flask is implemented via Python and is a lightweight framework that brings the various tools we've  used together. For example, we use the routing functionality of Flask to send the major urls (/countries, /about, /meteorite, /classifications) to angulars routing service 'ui-router'. We also use Flask-restless, a add-on for Flask, to create a RESTful API that can be called and return various information (See the design section of this wiki for further details). 
 ##SQLAlchemy
   SQLAlchemy is a ORM (Object Relational Mapper) that allows us to convert the tables that mySql uses to objects that flask can use.
 ##MySql
