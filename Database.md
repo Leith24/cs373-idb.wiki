@@ -26,3 +26,13 @@ Now that we have the files ready for Carina, we can continue to set up our MYSQL
       app.config['SQLALCHEMY_DATABASE_URI'] = SQLALCHEMY_DATABASE_URI
       app.config['SQLALCHEMY_COMMIT_ON_TEARDOWN'] = True
       app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False `  
+
+Furthermore, we also add in a manager object so we can call methods to create, manipulate, or tear down the data base from Carina. Our most notable methods are the createdb() and getfiles() methods. The createdb() creates our database so that we can populate it with our scraped data from our data sources. The getfiles() method then allows us to get the json files that contain the scraped data. From there, we can populate the database. 
+
+For Carina to be able to use the manager methods, we referred to the same tutorial as before, located [here] (https://getcarina.com/docs/tutorials/develop-a-python-web-application/#prerequisites) and ran the command 
+
+` docker-compose --file docker-compose-prod.yml run -d --rm --no-deps app python app.py createdb `  
+and  
+` docker-compose --file docker-compose-prod.yml run -d --rm --no-deps app python app.py getfiles `    
+
+so that we can utilize these methods we created.
