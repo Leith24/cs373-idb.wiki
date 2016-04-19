@@ -1,4 +1,5 @@
-
+# Routing
+All of the routing is done by a combination of Angular and Flask. We use Flask to run unit tests and to direct the client to the 5 pillars (meteorites, countries, classifications, splash page and the about page) when they first access the website. This means that a client can access any of these 5 pages with the name of the website(meteorite-landings.me) followed by a '/' followed by any of the 5 aforementioned pages. Once the client has arrived at these pages, they have the ability to navigate into the single instances of the 5 pillars, for example, once on meteorite-landings.me/meteorites, clients can then access a meteorite, which will result in their url becoming meteorite-landing.me/meteorites/idofmeteorite. From the single instance, the client can go back to the 5 major pillars by clicking on the navbar OR they can route to another specific instance of a seperate major pillar. 
 
 # RESTful API  
 
