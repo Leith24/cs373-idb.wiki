@@ -5,5 +5,5 @@
 - [Database] (https://github.com/Leith24/cs373-idb/wiki/Database)  
 - [Search] (https://github.com/Leith24/cs373-idb/wiki/Search)
 - [SWEstaurant API] (https://github.com/Leith24/cs373-idb/wiki/SWEstaurant)  
-- [Stories] ((https://github.com/Leith24/cs373-idb/wiki/Stories)  
+- [Stories] (https://github.com/Leith24/cs373-idb/wiki/Stories)  
 - [Tools] (https://github.com/Leith24/cs373-idb/wiki/Tools)  
