@@ -3,5 +3,5 @@
 - [Design] (https://github.com/Leith24/cs373-idb/wiki/Design)  
 - [Hosting] (https://github.com/Leith24/cs373-idb/wiki/Hosting)  
 - [Database] (https://github.com/Leith24/cs373-idb/wiki/Database)  
-- [Search] (https://github.com/Leith24/cs373-idb/wiki/Search
+- [Search] (https://github.com/Leith24/cs373-idb/wiki/Search)
 - [Tools] (https://github.com/Leith24/cs373-idb/wiki/Tools)  
