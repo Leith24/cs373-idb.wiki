@@ -19,6 +19,9 @@ The API is documented [here] (https://app.apiary.io/meteorites1/editor). Our cal
 * Country - The country where the meteor fell
 
 ## Classes
+
+![](https://github.com/Leith24/cs373-idb/blob/master/app/static/images/classifications_table-L5.png)
+
 There is a similar implementation for classifications of meteorites - referred to as classes in the API - where we can retrieve all the classes in our collection. To retrieve a single classification, we give in a classification_id and will retrieve all attributes from that specific classification.
 
 ### Explanation of Classes Attributes
@@ -44,7 +47,7 @@ Finally, we are able to list all countries where any meteorite has fallen. The e
 
 #Models
 
-![UML](https://github.com/Leith24/cs373-idb/app/static/images/UML.png.tiff)
+![UML](https://github.com/Leith24/cs373-idb/blob/master/app/static/images/Capture.PNG)  
 The models represent the three objects of interest for the website. Meteorites, their classifications, and the country in which they have fallen. Each contains information relevant to the individual objects, like touch down location and country square footage, things that would be relevant to analysis or quick information gathering on meteorites. Basic interconnection is that a meteorite has both a location and classification. Both have lists that contain meteorites that fall under them, for later display. 
 
 Countries and Classifications are handled differently in terms of how they are created/initialized. All the classifications should be initialized/set up before meteorites are added. This is because there is a limited number of them and acquiring all the necessary information is difficult to standardize just using something like the Wikipedia API. Countries, on the other hand, are created as meteorites are added to the database. This avoids adding countries that don't need to be added, and the information for the countries is easily acquirable by determining the country that the meteorite landed in via the meteorites latitude and longitude. We also avoid the possibility of having a country that will never show a meteorite as none have fallen there. Both will keep track of meteorites that belong to each respective country/classification within the class. This design choice was made because while both contain many meteorites, neither rely on meteorites to exists. An example of the contrary would be meteors to craters, which would be implemented as a child rather then an aggregation. 
