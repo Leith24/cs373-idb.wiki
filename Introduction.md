@@ -23,3 +23,23 @@ Knowing the amount of meteorites that have fallen on Earth gives us a percentage
 A client can use our website to find the classification of a specific meteorite as well in case that they are close-by or wants to know the general information about that meteorite. Knowing the classification of the meteorite could expand their knowledge about other meteorites that have fallen on Earth.
 
 All of this information could be used in combination for even more variety of uses or research. 
+
+As an astrologer, I want to be able to grab data from this website. I want the format to be in JSON. This is for my blog about classifications of meteorites.
+
+As a unit tester, I want to be able to check that the produced website can run tests. I want these tests to be in the about page to verify that the tests work in production. Also I want to see coverage data on the code.
+
+As the UI designer of the website, I want to be able to see the tables in pages. This is so our users do not have to scroll down too much to find the data they want. Also each page should not be too long and should be consistent with other pages.
+
+As a visitor of the website I want to be able to sort by year for meteorites. This is for any type of research I have that deals with trends or any year I consider special. Also it should be able to go ascending and descending.
+
+As the backend engineer of the website, I want to see that the databases are related. This should be shown in the API as well by having the other tabular data in each API call. For example, the meteorites API response has data for its classification as well as the country that it fell in.
+
+As a person using the API, I want a clear documentation of how to use the API. This documentation should tell me how to retrieve a single classification or all classifications. Also the website should have a link to this document in the about page.
+
+As a researcher, I want to be able to search for the data that I need. I do not want to waste time going through each page of countries to find Pakistan or Ireland. This search bar should be pretty prevalent in each table.
+
+As the UI designer, I want the splash page to have a map. This map should contain all the meteorite landings in the correct countries. Also I should be able to zoom in and out and move the map around.
+
+As a user of the website, I want to be able to move from meteorites to classifications or countries. This is so that a person interested in a classification/country has easy access to that page.  Also I should have more info on that country/classification.
+
+As the product manager of the website, I want to see the team members involved. I want to know how many commits they made as well as their name and bio. Also I want to see the group name in this page
