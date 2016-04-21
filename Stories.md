@@ -1,7 +1,14 @@
 As an extension of our use cases, we made a planning site on www.planitpoker.com where we made a total of ten user stories that would apply to our site. Many of these had already been completed by phase three of the project. Show here, again, are our user stories for ease of use rather than having to navigate back to our introduction page. Below each case was our voted on scrum number scales (0, 1/2, 1, 2, 3, 5, 8, 13, 20, 40, 100, and unknown) to estimate the time to completion and then the actual completion time (in the same scrum scale to represent our accuracy).
 
 1. As an astrologer, I want to be able to grab data from this website. I want the format to be in JSON. This is for my blog about classifications of meteorites.
+
+-  Voted: 3 Actual: 3 
+-  This was a lower number because our project needed to be able to produce JSON for our API calls. This is why we ended up ranking this higher than a 1/2. The actual time to completion was ranked as a 3 also because phase 2 was focused on this feature.
+
 2.  As a unit tester, I want to be able to check that the produced website can run tests. I want these tests to be in the about page to verify that the tests work in production. Also I want to see coverage data on the code.
+
+-  Voted 1/2 Actual: 3
+-  These unit tests were made during phase 1 and were regarded to be taken care of. However, once phase 2 was implemented, we realized that many of our test cases were actually broken due to database errors. These ended up taking more time than initially thought to complete.
 3. As the UI designer of the website, I want to be able to see the tables in pages. This is so our users do not have to scroll down too much to find the data they want. Also each page should not be too long and should be consistent with other pages.
 4. As a visitor of the website I want to be able to sort by year for meteorites. This is for any type of research I have that deals with trends or any year I consider special. Also it should be able to go ascending and descending.
 5. As the backend engineer of the website, I want to see that the databases are related. This should be shown in the API as well by having the other tabular data in each API call. For example, the meteorites API response has data for its classification as well as the country that it fell in.
