@@ -1,1 +1,5 @@
-Search info
+#Search
+
+Our search functionality on the website takes in a query, which will in almost all cases be a string. We then split the query into terms based on white space so that we can do multi term searches. We then iterate through the group of terms to see if they are in our 'or' functionality, meaning that it could be term a OR term b in a two-term search. In a one-term search, this would not matter. Once we have searched through all our tables, using helper methods to search each individual model for the terms, we then iterate through the terms again to match the and cases. For example, we are looking for meteorite that is of classification L AND landed in France. We then place this and result with the or result in a dictionary and return it to the user.
+
+Our front-end of the website makes this dictionary appealing to the user for ease of navigation. Case sensitivity is not an issue as we cast all the search queries to lower case to find all results.
